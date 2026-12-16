@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-203252-65C7-RosenPairSumCountHasNearFourthRootError",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b03eaa73710efdcec9a0a2d037db22778237940b700c2a17d7fef27b804d7e59",
+      "source": {
+        "revision": "e2f9a0172ec42edb58c240036fcceb677c2f6834",
+        "path": "README.md",
+        "sha256": "63055107d672752ae0db3401cadef54d2db2521135620d0287880331ee0c0f8c",
+        "authors": [
+          "Kenneth Rosen"
+        ],
+        "locator": "Printed p. 71 (PDF p. 29), paragraph beginning “A few days ago, Kenneth Rosen told me the following construction”, parenthetical version of the recursion and sentence beginning “Rosen hoped”.",
+        "prior_credit": "Kenneth Rosen constructed the sequence and proposed the error estimate, as reported by Paul Erdős in 1977."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every real $\\varepsilon>0$, does Rosen’s cumulative pair-sum count satisfy\n\\[\nR(x)=x+o\\bigl(x^{1/4+\\varepsilon}\\bigr)\n\\]\nas $x\\to\\infty$ through the nonnegative integers?",
+          "title": "Rosen’s conjecture on the near-fourth-root error in the cumulative pair-sum count",
+          "value": "The estimate would quantify how closely the greedy rule keeps the cumulative pair-sum count to its linear term, at the exponent of the Erdős–Fuchs lower obstruction."
+        },
+        "zh": {
+          "statement": "对每个实数 $\\varepsilon>0$，当非负整数 $x\\to\\infty$ 时，罗森数列的累计二元和表示数是否满足\n\\[\nR(x)=x+o\\bigl(x^{1/4+\\varepsilon}\\bigr)?\n\\]",
+          "title": "罗森数列累计二元和表示数的近四次根误差猜想",
+          "value": "该猜想刻画贪心递推能把累计二元和表示数控制在线性主项附近的精度，其指数与埃尔德什–富克斯下界障碍对应。"
+        }
+      }
+    }
+  }
 }
